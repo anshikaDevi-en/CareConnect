@@ -2,6 +2,10 @@
 
 CareConnect is a mini healthcare support web application designed to make healthcare-related support simple, accessible, and easy to use.
 
+## 🌐 Live Demo
+
+[Visit CareConnect Live Website](https://care-connect-git-main-devianshika905-6719s-projects.vercel.app/)
+
 ## 📌 Project Overview
 
 CareConnect provides a simple digital platform where users can:
