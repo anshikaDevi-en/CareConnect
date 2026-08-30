@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareConnect - Healthcare Support</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">CareConnect</div>
+
+        <div class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#support">Get Support</a>
+    <a href="#faq">FAQ Assistant</a>
+</div>
+    </nav>
+
+
+    
+    <!-- Hero Section -->
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <div class="hero-badge">
+            💙 Supporting Better Healthcare Access
+        </div>
+
+        <h1>
+            Healthcare Support,
+            <span>Made Simple.</span>
+        </h1>
+
+        <p>
+            CareConnect helps patients, volunteers, and families
+            connect with the right healthcare support quickly and easily.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#support" class="btn">
+                Get Support →
+            </a>
+
+            <a href="#services" class="btn secondary-btn">
+                Explore Services
+            </a>
+
+        </div>
+
+        <div class="hero-trust">
+            <div>
+                <strong>24/7</strong>
+                <span>Support Access</span>
+            </div>
+
+            <div>
+                <strong>3+</strong>
+                <span>Support Services</span>
+            </div>
+
+            <div>
+                <strong>🤖</strong>
+                <span>FAQ Assistant</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Services Section -->
+<section id="services" class="services-section">
+
+    <div class="section-title">
+        <div class="section-label">OUR SERVICES</div>
+
+        <h2>Support That Puts People First</h2>
+
+        <p>
+            CareConnect provides simple digital support for people
+            looking for healthcare-related assistance.
+        </p>
+    </div>
+
+
+    <div class="services-container">
+
+        <!-- Service 1 -->
+        <div class="service-card">
+
+            <div class="service-icon">🩺</div>
+
+            <h3>Healthcare Support</h3>
+
+            <p>
+                Submit a support request and share your requirements
+                with our support team.
+            </p>
+
+            <a href="#support">Request Support →</a>
+
+        </div>
+
+
+        <!-- Service 2 -->
+        <div class="service-card">
+
+            <div class="service-icon">🤝</div>
+
+            <h3>Volunteer With Us</h3>
+
+            <p>
+                Interested in helping others? Register your interest
+                and become part of our volunteer community.
+            </p>
+
+            <a href="#support">Join as Volunteer →</a>
+
+        </div>
+
+
+        <!-- Service 3 -->
+        <div class="service-card">
+
+            <div class="service-icon">📅</div>
+
+            <h3>Appointment Assistance</h3>
+
+            <p>
+                Get general assistance with appointment-related
+                support through our request form.
+            </p>
+
+            <a href="#support">Get Assistance →</a>
+
+        </div>
+
+
+        <!-- Service 4 -->
+        <div class="service-card">
+
+            <div class="service-icon">🤖</div>
+
+            <h3>FAQ Assistant</h3>
+
+            <p>
+                Get quick automated answers to common questions
+                about CareConnect services.
+            </p>
+
+            <a href="#faq">Ask Assistant →</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+    
+    <!-- Support Section -->
+<section id="support" class="support-section">
+
+    <div class="section-title">
+
+        <div class="section-label">GET SUPPORT</div>
+
+        <h2>How Can We Help?</h2>
+
+        <p>
+            Tell us what kind of support you need.
+            Our team can review your request and guide you further.
+        </p>
+
+    </div>
+
+
+    <div class="support-wrapper">
+
+        <div class="support-info">
+
+            <h3>We're Here to Help 💙</h3>
+
+            <p>
+                CareConnect is designed to make it easier for people
+                to reach the right support.
+            </p>
+
+            <div class="support-point">
+                <span>✓</span>
+                <p>Simple and easy support request</p>
+            </div>
+
+            <div class="support-point">
+                <span>✓</span>
+                <p>Multiple support categories</p>
+            </div>
+
+            <div class="support-point">
+                <span>✓</span>
+                <p>Quick automated FAQ assistance</p>
+            </div>
+
+        </div>
+
+
+        <form id="supportForm" class="support-form">
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="you@example.com"
+                        required
+                    >
+                </div>
+
+            </div>
+
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Enter your phone number"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="category">
+                        Support Category
+                    </label>
+
+                    <select id="category" required>
+
+                        <option value="">
+                            Select support type
+                        </option>
+
+                        <option value="General Support">
+                            General Healthcare Support
+                        </option>
+
+                        <option value="Volunteer">
+                            Volunteer
+                        </option>
+
+                        <option value="Appointment Help">
+                            Appointment Assistance
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="message">
+                    How can we help?
+                </label>
+
+                <textarea
+                    id="message"
+                    rows="5"
+                    placeholder="Tell us briefly about your requirement..."
+                    required
+                ></textarea>
+
+            </div>
+
+
+            <button type="submit" class="submit-btn">
+                Submit Support Request →
+            </button>
+
+
+            <p id="formMessage"></p>
+
+        </form>
+
+    </div>
+
+</section>
+<!-- FAQ Assistant Section -->
+<section id="faq" class="faq-section">
+
+    <div class="section-title">
+
+        <div class="section-label">AUTOMATED ASSISTANT</div>
+
+        <h2>CareConnect FAQ Assistant 🤖</h2>
+
+        <p>
+            Get quick automated answers to common questions
+            about our support services.
+        </p>
+
+    </div>
+
+
+    <div class="chatbot">
+
+        <!-- Chat Header -->
+        <div class="chat-header">
+
+            <div class="chat-avatar">
+                🤖
+            </div>
+
+            <div>
+                <h3>CareConnect Assistant</h3>
+                <span>● Online • Automated Support</span>
+            </div>
+
+        </div>
+
+
+        <!-- Chat Messages -->
+        <div id="chatMessages" class="chat-messages">
+
+            <div class="bot-message">
+
+                <strong>CareConnect Assistant</strong>
+
+                <p>
+                    Hi! 👋 I'm here to help you with general questions
+                    about CareConnect services.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Suggested Questions -->
+        <div class="suggested-questions">
+
+            <span>Try asking:</span>
+
+            <button onclick="askSuggested('How can I get support?')">
+                Healthcare Support
+            </button>
+
+            <button onclick="askSuggested('How can I volunteer?')">
+                Volunteer
+            </button>
+
+            <button onclick="askSuggested('How can I get appointment help?')">
+                Appointment Help
+            </button>
+
+        </div>
+
+
+        <!-- Chat Input -->
+        <div class="chat-input">
+
+            <input
+                type="text"
+                id="userQuestion"
+                placeholder="Type your question..."
+                autocomplete="off"
+            >
+
+            <button id="askButton">
+                Send →
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- About & Impact Section -->
+<section class="about-section">
+
+    <div class="about-container">
+
+        <div class="about-content">
+
+            <div class="section-label">ABOUT CARECONNECT</div>
+
+            <h2>Making Healthcare Support Easier</h2>
+
+            <p>
+                CareConnect is a digital healthcare support concept
+                designed to make it easier for people to find general
+                assistance and connect with support services.
+            </p>
+
+            <p>
+                The platform brings support requests, volunteer
+                assistance, appointment guidance and an automated FAQ
+                assistant together in one simple interface.
+            </p>
+
+            <a href="#support" class="btn">
+                Get Support →
+            </a>
+
+        </div>
+
+
+        <div class="impact-card">
+
+            <h3>Our Focus</h3>
+
+            <div class="impact-item">
+                <span>💙</span>
+                <div>
+                    <strong>Accessible Support</strong>
+                    <p>Simple digital access to support information.</p>
+                </div>
+            </div>
+
+            <div class="impact-item">
+                <span>🤝</span>
+                <div>
+                    <strong>Community Help</strong>
+                    <p>Connecting people with volunteer opportunities.</p>
+                </div>
+            </div>
+
+            <div class="impact-item">
+                <span>🤖</span>
+                <div>
+                    <strong>Smart Automation</strong>
+                    <p>Automated answers for common service questions.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- Footer -->
+    <!-- Footer -->
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h3>CareConnect 💙</h3>
+
+            <p>
+                Making healthcare support easier,
+                simpler and more accessible.
+            </p>
+        </div>
+
+
+        <div class="footer-links">
+
+            <h4>Quick Links</h4>
+
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#support">Get Support</a>
+            <a href="#faq">FAQ Assistant</a>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h4>Support</h4>
+
+            <a href="#support">Healthcare Support</a>
+            <a href="#support">Volunteer</a>
+            <a href="#support">Appointment Help</a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 CareConnect. Built as a healthcare support concept project.
+        </p>
+
+        <p>
+            General support information only — not medical advice.
+        </p>
+
+    </div>
+
+</footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
