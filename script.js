@@ -93,8 +93,8 @@ function getFAQResponse(question) {
 }
 
 
-// Ask Button
-askButton.addEventListener("click", function () {
+// Ask button
+askButton.addEventListener("click", async function () {
 
     const question = userQuestion.value.trim();
 
@@ -102,15 +102,68 @@ askButton.addEventListener("click", function () {
         return;
     }
 
+    // Show user's question
     addMessage(question, "user");
 
-    const response = getFAQResponse(question);
-
-    setTimeout(function () {
-        addMessage(response, "bot");
-    }, 500);
-
+    // Clear input
     userQuestion.value = "";
+
+    // Show loading message
+    addMessage("Thinking... 🤖", "bot");
+
+    try {
+
+        const response = await fetch("http://localhost:5000/api/faq", {
+            method: "POST",
+
+            headers: {
+                "Content-Type": "application/json"
+            },
+
+            body: JSON.stringify({
+                question: question
+            })
+        });
+
+        const data = await response.json();
+
+        // Remove loading message
+        const messages = document.querySelectorAll(".bot-message");
+        const lastMessage = messages[messages.length - 1];
+
+        if (lastMessage && lastMessage.textContent === "Thinking... 🤖") {
+            lastMessage.remove();
+        }
+
+        // Show backend response
+        addMessage(data.answer, "bot");
+
+    } catch (error) {
+
+        console.error(error);
+
+        const messages = document.querySelectorAll(".bot-message");
+        const lastMessage = messages[messages.length - 1];
+
+        if (lastMessage && lastMessage.textContent === "Thinking... 🤖") {
+            lastMessage.remove();
+        }
+
+        addMessage(
+            "Sorry, I'm unable to connect to the support assistant right now.",
+            "bot"
+        );
+    }
+});
+
+
+// Press Enter to send
+userQuestion.addEventListener("keypress", function (event) {
+
+    if (event.key === "Enter") {
+        askButton.click();
+    }
+
 });
 
 
