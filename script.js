@@ -113,7 +113,7 @@ askButton.addEventListener("click", async function () {
 
     try {
 
-        const response = await fetch("http://localhost:5000/api/faq", {
+        const response = await fetch("/api/faq", {
             method: "POST",
 
             headers: {
